@@ -1,1 +1,0 @@
-![dqdq](https://i.redd.it/tried-recreating-the-guts-vs-griffith-panel-a-while-back-in-v0-cyivji1ewwx81.jpg?width=640&format=pjpg&auto=webp&s=0725d382099b141e90792686c150de067eb74e9a)
