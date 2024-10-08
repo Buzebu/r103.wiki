@@ -1,3 +1,0 @@
-L'enfance de Griffith n'est pas beaucoup détailler dans le manga, mais de ce que nous savons Griffith vivait une vie moyenne jusqu’à ce qu'il commence a rêver d'un royaume et qu'il a acheter le behelit au diseur de bonne aventure 
-Dès ses premières années dans la bande du faucon il à déjà de multiple facette a certain moment il est enfantin et insouciant et à d'autre moment il fait preuve d'intention meurtrière, cette double facette lui permis de ramener des gens dans sa bande du faucon 
-A cause de cette bande et de Guts, Griffith oublie son rêve et commence a se soucier de ses camarades et exprime des regrets a leurs morts, il les a sauver en vendant son propre corps  
