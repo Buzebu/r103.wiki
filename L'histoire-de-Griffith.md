@@ -1,0 +1,2 @@
+L'enfance de Griffith n'est pas beaucoup détailler dans le manga, mais de ce que nous savons Griffith vivait une vie moyenne jusqu’à ce qu'il commence a rêver d'un royaume et qu'il a acheter le behelit au diseur de bonne aventure 
+Dès ses premières années dans la bande du faucon il à deja de multiple facette a certain moment il est 
