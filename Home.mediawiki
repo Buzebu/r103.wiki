@@ -1,4 +1,4 @@
-# '''Les parallèles entre Guts et Griffith'''
+==# '''Les parallèles entre Guts et Griffith'''==
 # -[[L'histoire de Griffith]]
 # -[[L'histoire de Guts]]
 # -[[Les différente représentation dans le manga]]
