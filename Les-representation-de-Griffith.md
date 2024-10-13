@@ -4,4 +4,4 @@ Griffith est souvent représentée comme un personnage dépassent l'entendement 
 Dès que Femto apparaît, Griffith bascule dans l'obscurité, prenant l'allure d'un démon. Chacune de ses actions est guidé par son rêve et il est prêt à tout sacrifier que ce soit ces amis ces camarade de bataille ou l'humanitée toute entier. 
 
 Cependant, derrière cette apparence impeccable se dissimule une froideur sans pitié. Pour d'autres, les sentiments ou la morale seraient des obstacles mais pour Griffith ses proches sont des pions pour qu'il puisse atteindre la liberté pure et son rêve.
-<img src="https://64.media.tumblr.com/2137de86d795413233ecf63ad4ce04ee/tumblr_pn2urtcu0G1rkcdfd_1280.jpg"/>
+<img src="https://preview.redd.it/griffith-manga-panel-colored-v0-q37bayt22iya1.png?width=640&crop=smart&auto=webp&s=59011daf19e6f72c38a78dd64b2171e076fffbc3"/>
